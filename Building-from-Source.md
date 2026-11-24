@@ -1,3 +1,9 @@
+
+<img width="960" height="560" alt="REPO" src="https://github.com/user-attachments/assets/e3a0394c-f7dc-463c-acdb-2d9717effeae" />
+
+
+
+
 ## Building UnisonOS ONE from Source
 
 UnisonOS ONE uses postmarketOS's 'pmbootstrap' utility alongside our custom 'pmaports' overlay.
@@ -13,13 +19,28 @@ UnisonOS ONE uses postmarketOS's 'pmbootstrap' utility alongside our custom 'pma
 * Minimum Free space required is ATLEAST 20gb of free space. (To allow apps + Custom animation engines to have some space.)
 
 
+***
+
+
 ## Build steps
 
+1. **Install 'pmbootstrap'**
 
+> pip install --user pmbootstrap
 
+2. **Clone the UnisonOS ONE repo**
 
+> git clone https://github.com/UnisonOS-ONE/UnisonOS.git
 
+3. **Initialize target device**
 
+>  pmbootstrap init
+
+4. **Select device codename & choose 'plasma-mobile' for Mobile or 'plasma-desktop for PC.**
+
+> pmbootstrap install
+
+> pmbootstrap export
 
 
 ***
