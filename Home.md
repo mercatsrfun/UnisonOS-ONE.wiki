@@ -19,7 +19,7 @@ I wanted to show that Seamless integration, Beautiful design, Consistent animati
 
 > -> [**Devices supported by UnisonOS ONE**](url)
 
-> -> [**Building from Source**](https://github.com/UnisonOS-ONE/wiki/Building-from-Source)
+> -> [**Building from Source**](https://github.com/mercatsrfun/UnisonOS-ONE/wiki/Building-from-Source)
 
 > -> [**Figma design showcase**](url)
 
